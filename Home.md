@@ -16,7 +16,7 @@ __otpboxFrame.show();
 <script type='text/javascript' charset='UTF-8' src="https://otpbox.test/load/bundle.js?secretKey={secretKey}"></script>
 <script type='text/javascript'>
 __otpboxFrame.run({
-    phoneNumber: '[0903123123]'
+    phoneNumber: '0903123123'
 });
 </script>
 ```
@@ -44,7 +44,7 @@ __otpboxFrame.show();
 
 // Form: you can push user's mobile phone to OTPBox
 __otpboxFrame.run({
-   phoneNumber: '[0903123123]'
+   phoneNumber: '0903123123'
 });
 </script>
 </body>
